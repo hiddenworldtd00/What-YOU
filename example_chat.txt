@@ -1,0 +1,24 @@
+[01/01/2024, 10:00:00] Amadou: Salam! Ca va?
+[01/01/2024, 10:01:15] Moi: Wa alaykoum salam! Ca va bien merci. Et toi?
+[01/01/2024, 10:02:30] Amadou: Hamdoulillah. J'ai trouvé un bon cours de Python
+[01/01/2024, 10:03:45] Moi: Waouh! Partage le lien stp
+[01/01/2024, 10:04:20] Amadou: C'est ALLIM par HIDDEN_WORLD
+[01/01/2024, 10:05:10] Moi: Merci frère! Je vais checker ça
+[01/01/2024, 10:06:00] Amadou: <fichier joint: cours_python.pdf>
+[01/01/2024, 10:07:30] Moi: <Médias omis>
+[02/01/2024, 09:00:00] Amadou: Tu as commencé le cours?
+[02/01/2024, 09:30:15] Moi: Oui! C'est très bien expliqué
+[02/01/2024, 09:31:00] Amadou: Parfait! On se fait une session ce soir?
+[02/01/2024, 09:45:20] Moi: Carrément! À 20h?
+[02/01/2024, 09:46:00] Amadou: OK 👍
+[02/01/2024, 20:00:00] Amadou: Je suis prêt
+[02/01/2024, 20:05:10] Moi: Moi aussi. On commence par les variables?
+[02/01/2024, 20:06:30] Amadou: Oui c'est la base
+[02/01/2024, 20:30:00] Moi: J'ai compris les int et str
+[02/01/2024, 20:31:00] Amadou: Bien! Passons aux listes maintenant
+[02/01/2024, 21:00:00] Moi: C'est plus compliqué mais je gère
+[02/01/2024, 21:15:00] Amadou: Tu progresses vite!
+[02/01/2024, 21:30:00] Moi: Merci! C'est grâce à toi
+[02/01/2024, 21:45:00] Amadou: Demain on fait les fonctions?
+[02/01/2024, 21:50:00] Moi: OK parfait! Bonne nuit
+[02/01/2024, 21:51:00] Amadou: Bonne nuit frère
